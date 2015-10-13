@@ -18,7 +18,7 @@
       "text": "test",
       "deadline": "2015-09-01T00:00:00Z",
       "responsible": null,
-      "signs": [],
+      "signs_count": 42,
       "status": "V"
     }
   ]
