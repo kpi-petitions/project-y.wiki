@@ -89,12 +89,12 @@ X-CSRFToken:eExBDkRr2OKv6Psx3AAE46TpGx5mX94t
 
 ## Social authorization: VK
 
-1. Open in modal window /accounts/vk/login/
+1. Open in modal window `/accounts/vk/login/`
 2. After login procedure VK will redirect to `/accounts/vk/login/callback/?{some parameters}` and sets session cookies
 3. Close modal window and you're logged in
 
 ## Social authorization: Facebook
 
-1. Open in modal window /accounts/facebook/login/
+1. Open in modal window `/accounts/facebook/login/`
 2. After login procedure VK will redirect to `/accounts/vk/login/callback/?{some parameters}` and sets session cookies
 3. Close modal window and you're logged in
